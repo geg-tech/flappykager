@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bngxlvdw7wx6m"]
+
+[ext_resource type="Texture2D" uid="uid://b2tkldd13labr" path="res://assets/noah.png" id="1_4nxrx"]
+
+[node name="Node2D" type="Node2D" unique_id=528795650]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1770659832]
+scale = Vector2(0.04, 0.05)
+texture = ExtResource("1_4nxrx")
